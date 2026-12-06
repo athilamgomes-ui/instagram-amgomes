@@ -66032,10 +66032,11 @@
   "data": "2026-12-05T14:51:46+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 127,
-  "views": 144,
+  "alcance": 129,
+  "views": 149,
   "respostas": 0,
-  "interacoes": 0
+  "interacoes": 0,
+  "navegacao": 137
  },
  {
   "id": "17960166786269302",
@@ -66043,10 +66044,11 @@
   "data": "2026-12-05T14:51:02+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 132,
-  "views": 145,
+  "alcance": 134,
+  "views": 150,
   "respostas": 0,
-  "interacoes": 1
+  "interacoes": 1,
+  "navegacao": 141
  },
  {
   "id": "18104774813413825",
@@ -66054,10 +66056,11 @@
   "data": "2026-12-05T14:48:27+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 138,
-  "views": 156,
+  "alcance": 140,
+  "views": 162,
   "respostas": 0,
-  "interacoes": 0
+  "interacoes": 0,
+  "navegacao": 149
  },
  {
   "id": "18422232469086999",
@@ -66065,11 +66068,11 @@
   "data": "2026-12-05T14:37:42+0000",
   "loja": "L4",
   "legenda": "Feedback  que amamos 👏 👏 👏 👏",
-  "alcance": 140,
-  "views": 165,
+  "alcance": 148,
+  "views": 169,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 13
+  "navegacao": 162
  },
  {
   "id": "18093219758252230",
@@ -66077,11 +66080,11 @@
   "data": "2026-12-05T13:16:56+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 157,
-  "views": 173,
+  "alcance": 158,
+  "views": 176,
   "respostas": 0,
   "interacoes": 1,
-  "navegacao": 46
+  "navegacao": 168
  },
  {
   "id": "17929510833201225",
@@ -66089,11 +66092,11 @@
   "data": "2026-12-05T13:15:45+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 162,
-  "views": 172,
+  "alcance": 163,
+  "views": 175,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 46
+  "navegacao": 172
  },
  {
   "id": "18139835323661187",
@@ -66101,11 +66104,11 @@
   "data": "2026-12-05T13:15:08+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 161,
-  "views": 177,
+  "alcance": 164,
+  "views": 180,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 50
+  "navegacao": 177
  },
  {
   "id": "18122738756053021",
@@ -66113,11 +66116,11 @@
   "data": "2026-12-05T13:13:30+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 164,
-  "views": 203,
+  "alcance": 170,
+  "views": 207,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 58
+  "navegacao": 203
  },
  {
   "id": "18013810052778181",
@@ -66125,11 +66128,11 @@
   "data": "2026-12-05T13:09:34+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 171,
-  "views": 213,
+  "alcance": 176,
+  "views": 217,
   "respostas": 1,
   "interacoes": 2,
-  "navegacao": 61
+  "navegacao": 207
  },
  {
   "id": "17887423839528136",
@@ -66137,11 +66140,11 @@
   "data": "2026-12-05T13:08:00+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 176,
-  "views": 205,
+  "alcance": 178,
+  "views": 209,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 63
+  "navegacao": 200
  },
  {
   "id": "18110625032640280",
@@ -66149,11 +66152,11 @@
   "data": "2026-12-05T12:23:51+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 192,
-  "views": 213,
+  "alcance": 194,
+  "views": 217,
   "respostas": 1,
   "interacoes": 1,
-  "navegacao": 80
+  "navegacao": 207
  },
  {
   "id": "17900562696417973",
@@ -66161,11 +66164,11 @@
   "data": "2026-12-05T12:15:59+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 191,
-  "views": 216,
+  "alcance": 193,
+  "views": 220,
   "respostas": 2,
   "interacoes": 2,
-  "navegacao": 78
+  "navegacao": 213
  },
  {
   "id": "17867873241692772",
@@ -66173,11 +66176,11 @@
   "data": "2026-12-05T12:00:27+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 193,
-  "views": 219,
+  "alcance": 204,
+  "views": 221,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 81
+  "navegacao": 214
  },
  {
   "id": "18098787338176127",
@@ -66185,11 +66188,11 @@
   "data": "2026-12-05T11:47:14+0000",
   "loja": "L4",
   "legenda": "",
-  "alcance": 206,
-  "views": 226,
+  "alcance": 209,
+  "views": 229,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 82
+  "navegacao": 213
  },
  {
   "id": "17992074972108629",
@@ -66197,11 +66200,11 @@
   "data": "2026-12-05T13:08:28+0000",
   "loja": "L5",
   "legenda": "Igora",
-  "alcance": 260,
-  "views": 300,
+  "alcance": 264,
+  "views": 304,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 75
+  "navegacao": 286
  },
  {
   "id": "17995770336074564",
@@ -66210,10 +66213,10 @@
   "loja": "L5",
   "legenda": "",
   "alcance": 263,
-  "views": 302,
+  "views": 306,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 85
+  "navegacao": 302
  },
  {
   "id": "18171045712489243",
@@ -66221,11 +66224,11 @@
   "data": "2026-12-05T12:59:41+0000",
   "loja": "L5",
   "legenda": "Qualquer unidade apenas 9,90$",
-  "alcance": 276,
-  "views": 334,
+  "alcance": 278,
+  "views": 339,
   "respostas": 1,
   "interacoes": 1,
-  "navegacao": 96
+  "navegacao": 335
  },
  {
   "id": "18135051697765188",
@@ -66233,11 +66236,11 @@
   "data": "2026-12-05T12:51:35+0000",
   "loja": "L5",
   "legenda": "19,80$ VITAMINA C",
-  "alcance": 280,
-  "views": 347,
+  "alcance": 281,
+  "views": 352,
   "respostas": 0,
   "interacoes": 2,
-  "navegacao": 105
+  "navegacao": 345
  },
  {
   "id": "18353218036284218",
@@ -66245,11 +66248,11 @@
   "data": "2026-12-05T12:48:49+0000",
   "loja": "L5",
   "legenda": "EFEITO SECATIVO  19,80$",
-  "alcance": 283,
-  "views": 356,
+  "alcance": 287,
+  "views": 360,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 102
+  "navegacao": 343
  },
  {
   "id": "17921060322470694",
@@ -66257,11 +66260,11 @@
   "data": "2026-12-05T12:45:05+0000",
   "loja": "L5",
   "legenda": "",
-  "alcance": 295,
-  "views": 351,
+  "alcance": 296,
+  "views": 355,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 111
+  "navegacao": 336
  },
  {
   "id": "18135285616784610",
@@ -66269,11 +66272,11 @@
   "data": "2026-12-05T12:40:06+0000",
   "loja": "L5",
   "legenda": "Pure.us Apenas 14,90 cada intes",
-  "alcance": 294,
-  "views": 345,
+  "alcance": 298,
+  "views": 349,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 114
+  "navegacao": 338
  },
  {
   "id": "18091902014323194",
@@ -66281,11 +66284,11 @@
   "data": "2026-12-05T12:34:16+0000",
   "loja": "L5",
   "legenda": "Máscara com efeito \nTeia 🕸️",
-  "alcance": 306,
-  "views": 354,
+  "alcance": 308,
+  "views": 358,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 121
+  "navegacao": 347
  },
  {
   "id": "18031126916873443",
@@ -66293,11 +66296,11 @@
   "data": "2026-12-05T12:29:58+0000",
   "loja": "L5",
   "legenda": "Banho De Lua",
-  "alcance": 314,
-  "views": 360,
+  "alcance": 315,
+  "views": 364,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 132
+  "navegacao": 354
  },
  {
   "id": "18076488638788655",
@@ -66305,11 +66308,11 @@
   "data": "2026-12-05T12:22:33+0000",
   "loja": "L5",
   "legenda": "17,45",
-  "alcance": 317,
-  "views": 367,
+  "alcance": 321,
+  "views": 371,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 121
+  "navegacao": 359
  },
  {
   "id": "18653637760057257",
@@ -66317,11 +66320,11 @@
   "data": "2026-12-05T12:20:40+0000",
   "loja": "L5",
   "legenda": "Poucas unidades 👀",
-  "alcance": 333,
-  "views": 375,
+  "alcance": 334,
+  "views": 379,
   "respostas": 1,
   "interacoes": 1,
-  "navegacao": 122
+  "navegacao": 365
  },
  {
   "id": "17913729759319282",
@@ -66329,90 +66332,106 @@
   "data": "2026-12-05T12:17:21+0000",
   "loja": "L5",
   "legenda": "",
-  "alcance": 357,
-  "views": 407,
+  "alcance": 361,
+  "views": 412,
   "respostas": 0,
   "interacoes": 1,
-  "navegacao": 141
+  "navegacao": 389
  },
  {
   "id": "18226190542354538",
   "tipo": "IMAGE",
   "data": "2026-12-05T18:11:54+0000",
-  "alcance": 178,
-  "views": 213,
+  "alcance": 312,
+  "views": 373,
   "respostas": 0,
   "interacoes": 0,
-  "loja": "L1"
+  "loja": "L1",
+  "legenda": "@casadabelezaaltamira",
+  "navegacao": 355
  },
  {
   "id": "18603279253071612",
   "tipo": "IMAGE",
   "data": "2026-12-05T18:10:08+0000",
-  "alcance": 193,
-  "views": 224,
+  "alcance": 327,
+  "views": 381,
   "respostas": 0,
   "interacoes": 0,
-  "loja": "L1"
+  "loja": "L1",
+  "legenda": "",
+  "navegacao": 360
  },
  {
   "id": "18156537496546577",
   "tipo": "VIDEO",
   "data": "2026-12-05T17:26:16+0000",
-  "alcance": 229,
-  "views": 259,
+  "alcance": 357,
+  "views": 406,
   "respostas": 0,
-  "interacoes": 0,
-  "loja": "L1"
+  "interacoes": 1,
+  "loja": "L1",
+  "legenda": "Presentinho ja saindo por aqui 😊👏🏼👏🏼👏🏼",
+  "navegacao": 388
  },
  {
   "id": "17902206996405820",
   "tipo": "VIDEO",
   "data": "2026-12-05T17:24:56+0000",
-  "alcance": 235,
-  "views": 277,
+  "alcance": 365,
+  "views": 431,
   "respostas": 0,
   "interacoes": 0,
-  "loja": "L1"
+  "loja": "L1",
+  "legenda": "Reposição",
+  "navegacao": 410
  },
  {
   "id": "18137693107668632",
   "tipo": "VIDEO",
   "data": "2026-12-05T16:23:40+0000",
-  "alcance": 269,
-  "views": 323,
+  "alcance": 398,
+  "views": 479,
   "respostas": 0,
   "interacoes": 0,
-  "loja": "L1"
+  "loja": "L1",
+  "legenda": "Perfume capilar \n R$ 87,90",
+  "navegacao": 471
  },
  {
   "id": "18109252673637533",
   "tipo": "VIDEO",
   "data": "2026-12-05T16:20:44+0000",
-  "alcance": 283,
-  "views": 312,
+  "alcance": 417,
+  "views": 464,
   "respostas": 0,
   "interacoes": 0,
-  "loja": "L1"
+  "loja": "L1",
+  "legenda": "",
+  "navegacao": 448
  },
  {
   "id": "18103712834405927",
   "tipo": "VIDEO",
   "data": "2026-12-05T16:19:51+0000",
-  "alcance": 285,
-  "views": 324,
+  "alcance": 425,
+  "views": 475,
   "respostas": 1,
   "interacoes": 1,
-  "loja": "L1"
+  "loja": "L1",
+  "legenda": "",
+  "navegacao": 457
  },
  {
   "id": "18181452526452481",
   "tipo": "VIDEO",
   "data": "2026-12-05T16:17:13+0000",
-  "alcance": 310,
-  "views": 354,
+  "alcance": 468,
+  "views": 533,
   "respostas": 0,
-  "interacoes": 0,
-  "loja": "L1"
+  "interacoes": 1,
+  "loja": "L1",
+  "legenda": "",
+  "navegacao": 491
  }
 ]
