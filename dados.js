@@ -1,7 +1,7 @@
 // Gerado automaticamente por coleta_instagram.mjs — NÃO EDITAR NA MÃO
 const DADOS_IG = {
- "coletadoEm": "2026-12-09T22:27:08.708Z",
- "coletadoEmBR": "09/12/2026, 19:27:08",
+ "coletadoEm": "2026-12-10T21:41:05.546Z",
+ "coletadoEmBR": "10/12/2026, 18:41:05",
  "lojas": [
   {
    "codigo": "L1",
@@ -10,26 +10,40 @@ const DADOS_IG = {
    "perfil": {
     "username": "casadabelezaaltamira",
     "nome": "Loja Casa da Beleza | Cosméticos | Cabelos | Profissional",
-    "seguidores": 10941,
-    "seguindo": 1582,
-    "totalPosts": 807,
+    "seguidores": 10949,
+    "seguindo": 1583,
+    "totalPosts": 808,
     "bio": "✨Facilitando sua conexão com marcas  \n⚜️Somos líderes em cosméticos, maquiagens e produtos para salão. \n💡Novidade nos Stories \n📱WhatsApp no Link 👇🏽",
     "website": "http://wa.me/5593991550606",
-    "foto": "https://scontent.fatm1-1.fna.fbcdn.net/v/t51.2885-15/323793468_5633950376700244_8818905859412746088_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=52POW58to9QQ7kNvwHDm3ns&_nc_oc=AdqINH_NTlfxxZud6E52Ahqloq_RX4UGMiFFLlF8NyItR_ARc-aDEGSagqJmstlm936fBQ1OzfITbgh_Hf4andUq&_nc_zt=23&_nc_ht=scontent.fatm1-1.fna&edm=AJ-jyNUEAAAA&oh=00_AQWmNydH64K11g9rHHd-3hRbpwXf91Qma6oijry5uXRuVA&oe=6B1FBD40"
+    "foto": "https://scontent.fatm1-1.fna.fbcdn.net/v/t51.2885-15/323793468_5633950376700244_8818905859412746088_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=52POW58to9QQ7kNvwGEx55k&_nc_oc=Adq2Ib1aNFgwJoDvzfo1m7Heku_bLPqm5EeEfieanvtCe-_jSipK8G-o0xriMGUV8U8P9WUdvth-uNtqfXc8_vjM&_nc_zt=23&_nc_ht=scontent.fatm1-1.fna&edm=AJ-jyNUEAAAA&oh=00_AQWMu5sXna3mqtav9wGPc7kKcU42Xg66ds4d7AWsJzW2ZA&oe=6B20D680"
    },
    "posts": [
+    {
+     "id": "17976562452192467",
+     "legenda": "",
+     "tipo": "CAROUSEL_ALBUM",
+     "produto": "FEED",
+     "data": "2026-12-10T13:42:12+0000",
+     "curtidas": 7,
+     "comentarios": 0,
+     "salvos": 0,
+     "compartilhamentos": 1,
+     "alcance": 103,
+     "views": 325,
+     "link": "https://www.instagram.com/p/DgxSUsvG3At/"
+    },
     {
      "id": "17879625552586065",
      "legenda": "",
      "tipo": "VIDEO",
      "produto": "REELS",
      "data": "2026-12-07T13:07:28+0000",
-     "curtidas": 10,
+     "curtidas": 11,
      "comentarios": 0,
      "salvos": 0,
      "compartilhamentos": 3,
-     "alcance": 446,
-     "views": 679,
+     "alcance": 609,
+     "views": 883,
      "link": "https://www.instagram.com/reel/Dgpf2l6Bngb/"
     },
     {
@@ -38,12 +52,12 @@ const DADOS_IG = {
      "tipo": "VIDEO",
      "produto": "REELS",
      "data": "2026-11-27T13:26:25+0000",
-     "curtidas": 20,
+     "curtidas": 21,
      "comentarios": 3,
      "salvos": 0,
      "compartilhamentos": 3,
-     "alcance": 979,
-     "views": 1491,
+     "alcance": 1014,
+     "views": 1557,
      "link": "https://www.instagram.com/reel/DgPyKChB7qG/"
     },
     {
@@ -70,8 +84,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 0,
      "compartilhamentos": 1,
-     "alcance": 591,
-     "views": 812,
+     "alcance": 592,
+     "views": 813,
      "link": "https://www.instagram.com/reel/DfKmm04PGrh/"
     },
     {
@@ -85,7 +99,7 @@ const DADOS_IG = {
      "salvos": 1,
      "compartilhamentos": 7,
      "alcance": 2950,
-     "views": 4191,
+     "views": 4192,
      "link": "https://www.instagram.com/reel/DfFOQneRdSj/"
     },
     {
@@ -126,8 +140,8 @@ const DADOS_IG = {
      "comentarios": 9,
      "salvos": 0,
      "compartilhamentos": 8,
-     "alcance": 1626,
-     "views": 2792,
+     "alcance": 1628,
+     "views": 2794,
      "link": "https://www.instagram.com/reel/DeennxjxkBd/"
     },
     {
@@ -140,8 +154,8 @@ const DADOS_IG = {
      "comentarios": 5,
      "salvos": 1,
      "compartilhamentos": 2,
-     "alcance": 895,
-     "views": 1349,
+     "alcance": 900,
+     "views": 1355,
      "link": "https://www.instagram.com/reel/Dd7UyWEvQlW/"
     },
     {
@@ -1816,7 +1830,7 @@ const DADOS_IG = {
      "tipo": "VIDEO",
      "produto": "REELS",
      "data": "2025-02-12T19:21:36+0000",
-     "curtidas": 33,
+     "curtidas": 32,
      "comentarios": 13,
      "salvos": 0,
      "compartilhamentos": 1,
@@ -10983,229 +10997,76 @@ const DADOS_IG = {
    ],
    "stories": [
     {
-     "id": "18120576758125941",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T13:07:18+0000",
-     "alcance": 238,
-     "views": 258,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "18003003234031269",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T13:07:17+0000",
-     "alcance": 242,
-     "views": 266,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "18122323258798901",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T13:07:16+0000",
-     "alcance": 244,
-     "views": 272,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "18035131100686473",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T13:07:15+0000",
-     "alcance": 248,
-     "views": 291,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "18082340294430031",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T13:07:14+0000",
-     "alcance": 253,
-     "views": 292,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "18062920730804619",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T13:00:37+0000",
-     "alcance": 254,
-     "views": 282,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "18109132154398726",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T13:00:36+0000",
-     "alcance": 256,
-     "views": 299,
-     "respostas": 1,
-     "interacoes": 1
-    },
-    {
-     "id": "18103634009393710",
+     "id": "18088474415334962",
      "tipo": "VIDEO",
-     "data": "2026-12-09T12:51:36+0000",
-     "alcance": 262,
-     "views": 335,
+     "data": "2026-12-10T13:47:06+0000",
+     "alcance": 183,
+     "views": 211,
      "respostas": 2,
      "interacoes": 3
     },
     {
-     "id": "18087489782709063",
-     "tipo": "VIDEO",
-     "data": "2026-12-09T12:45:49+0000",
-     "alcance": 263,
-     "views": 328,
+     "id": "18115366736259630",
+     "tipo": "IMAGE",
+     "data": "2026-12-10T13:44:41+0000",
+     "alcance": 187,
+     "views": 218,
      "respostas": 0,
      "interacoes": 1
     },
     {
-     "id": "18123136837972730",
+     "id": "18127366844319117",
      "tipo": "VIDEO",
-     "data": "2026-12-09T12:36:31+0000",
-     "alcance": 268,
-     "views": 308,
+     "data": "2026-12-10T13:44:15+0000",
+     "alcance": 195,
+     "views": 224,
      "respostas": 0,
-     "interacoes": 0
+     "interacoes": 1
     },
     {
-     "id": "18118473860128644",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T12:34:53+0000",
-     "alcance": 270,
-     "views": 294,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "18089158271551615",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T12:34:52+0000",
-     "alcance": 269,
-     "views": 293,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "18033552422691852",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T12:34:51+0000",
-     "alcance": 270,
-     "views": 293,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "17980106259175166",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T12:34:50+0000",
-     "alcance": 275,
-     "views": 297,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "17917399977484207",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T12:34:49+0000",
-     "alcance": 279,
-     "views": 300,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "18439871215195775",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T12:34:48+0000",
-     "alcance": 279,
-     "views": 299,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "18515103439097477",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T12:34:47+0000",
-     "alcance": 280,
-     "views": 301,
-     "respostas": 0,
-     "interacoes": 0
-    },
-    {
-     "id": "18117979079181915",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T12:34:46+0000",
-     "alcance": 286,
-     "views": 320,
-     "respostas": 1,
-     "interacoes": 2
-    },
-    {
-     "id": "18116528798127847",
+     "id": "18098257586494835",
      "tipo": "VIDEO",
-     "data": "2026-12-09T12:32:45+0000",
-     "alcance": 286,
-     "views": 330,
+     "data": "2026-12-10T13:43:40+0000",
+     "alcance": 196,
+     "views": 225,
+     "respostas": 0,
+     "interacoes": 1
+    },
+    {
+     "id": "18075153383616892",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T13:43:23+0000",
+     "alcance": 205,
+     "views": 228,
      "respostas": 0,
      "interacoes": 2
     },
     {
-     "id": "18122975221778004",
-     "tipo": "VIDEO",
-     "data": "2026-12-09T12:26:19+0000",
-     "alcance": 290,
-     "views": 340,
-     "respostas": 1,
-     "interacoes": 3
-    },
-    {
-     "id": "18125817503473951",
-     "tipo": "VIDEO",
-     "data": "2026-12-09T12:17:58+0000",
-     "alcance": 290,
-     "views": 327,
-     "respostas": 0,
-     "interacoes": 3
-    },
-    {
-     "id": "17921284596494993",
+     "id": "18095484260241596",
      "tipo": "IMAGE",
-     "data": "2026-12-09T12:17:09+0000",
-     "alcance": 295,
-     "views": 334,
+     "data": "2026-12-10T13:42:21+0000",
+     "alcance": 209,
+     "views": 234,
      "respostas": 0,
-     "interacoes": 2
+     "interacoes": 0
     },
     {
-     "id": "18116052985879887",
+     "id": "18098622380271636",
      "tipo": "VIDEO",
-     "data": "2026-12-09T12:16:25+0000",
-     "alcance": 298,
-     "views": 349,
+     "data": "2026-12-10T11:39:27+0000",
+     "alcance": 231,
+     "views": 255,
      "respostas": 0,
-     "interacoes": 2
+     "interacoes": 0
     },
     {
-     "id": "18128393839932557",
+     "id": "17934518478425873",
      "tipo": "VIDEO",
-     "data": "2026-12-09T12:12:01+0000",
-     "alcance": 302,
-     "views": 365,
-     "respostas": 1,
-     "interacoes": 3
-    },
-    {
-     "id": "18020525528752289",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T12:06:42+0000",
-     "alcance": 303,
-     "views": 357,
+     "data": "2026-12-10T11:39:05+0000",
+     "alcance": 246,
+     "views": 274,
      "respostas": 0,
-     "interacoes": 2
+     "interacoes": 1
     }
    ],
    "dms": {
@@ -11225,12 +11086,12 @@ const DADOS_IG = {
    "perfil": {
     "username": "missbelezaoficial",
     "nome": "Loja Miss Beleza | Cabelos | Pele | Cosméticos",
-    "seguidores": 8533,
-    "seguindo": 2821,
+    "seguidores": 8539,
+    "seguindo": 2823,
     "totalPosts": 634,
     "bio": "✨| Aqui a estrela é você!\n🏆| Somos referência em produtos para cuidar da sua beleza \n📱| Novidades nos Stories\n🗣️| Fale conosco clica no Link👇🏽",
     "website": "https://sandwiche.me/missbeleza",
-    "foto": "https://scontent.fatm1-1.fna.fbcdn.net/v/t51.2885-15/323722390_215950447492119_1743567769454295806_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=wEWayYHL1osQ7kNvwELsO1k&_nc_oc=Ado6F9fzsy3mx2Aib8fMyOPbb538sdfiYV10y-vc6yvkF8kCwvAIvnHh3iM_2TNmDNA&_nc_zt=23&_nc_ht=scontent.fatm1-1.fna&edm=AJ-jyNUEAAAA&oh=00_AQXLdrbTlaNpNov0TKbJaQIHLoQifnqviGxp3FQ_Ft5Rrw&oe=6B1FB87E"
+    "foto": "https://scontent.fatm1-1.fna.fbcdn.net/v/t51.2885-15/323722390_215950447492119_1743567769454295806_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=wEWayYHL1osQ7kNvwG9JqLL&_nc_oc=AdpaN2QlYaxGKphVYUHUfakCyEpfXE0a2l4aZjJUnpeKa3tzVQMmGTadnfCflEyqLzLP88FlUOXYXae3PNkO_dDH&_nc_zt=23&_nc_ht=scontent.fatm1-1.fna&edm=AJ-jyNUEAAAA&oh=00_AQWNFBl-TH0VXIyHEyLf_IVbOh6eM1Gibf3U2PtjCYPWvw&oe=6B2109FE"
    },
    "posts": [
     {
@@ -11243,8 +11104,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 0,
      "compartilhamentos": 1,
-     "alcance": 620,
-     "views": 1074,
+     "alcance": 639,
+     "views": 1117,
      "link": "https://www.instagram.com/reel/Dgda_z3PU1F/"
     },
     {
@@ -11257,8 +11118,8 @@ const DADOS_IG = {
      "comentarios": 3,
      "salvos": 0,
      "compartilhamentos": 5,
-     "alcance": 971,
-     "views": 1401,
+     "alcance": 979,
+     "views": 1409,
      "link": "https://www.instagram.com/reel/DgNrL4ehtCc/"
     },
     {
@@ -11271,8 +11132,8 @@ const DADOS_IG = {
      "comentarios": 9,
      "salvos": 0,
      "compartilhamentos": 47,
-     "alcance": 1520,
-     "views": 2178,
+     "alcance": 1522,
+     "views": 2184,
      "link": "https://www.instagram.com/reel/Df2BegHsRB9/"
     },
     {
@@ -11285,8 +11146,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 0,
      "compartilhamentos": 5,
-     "alcance": 867,
-     "views": 1297,
+     "alcance": 872,
+     "views": 1305,
      "link": "https://www.instagram.com/reel/Dfrrq9UvOkX/"
     },
     {
@@ -11299,8 +11160,8 @@ const DADOS_IG = {
      "comentarios": 8,
      "salvos": 1,
      "compartilhamentos": 8,
-     "alcance": 669,
-     "views": 1144,
+     "alcance": 685,
+     "views": 1162,
      "link": "https://www.instagram.com/reel/DfnRD0aRyj7/"
     },
     {
@@ -11313,8 +11174,8 @@ const DADOS_IG = {
      "comentarios": 5,
      "salvos": 0,
      "compartilhamentos": 10,
-     "alcance": 840,
-     "views": 1222,
+     "alcance": 843,
+     "views": 1224,
      "link": "https://www.instagram.com/reel/Dfkl3XQtCI2/"
     },
     {
@@ -11327,8 +11188,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 1,
      "compartilhamentos": 3,
-     "alcance": 507,
-     "views": 725,
+     "alcance": 508,
+     "views": 726,
      "link": "https://www.instagram.com/reel/De__hyRREE0/"
     },
     {
@@ -11341,8 +11202,8 @@ const DADOS_IG = {
      "comentarios": 2,
      "salvos": 0,
      "compartilhamentos": 2,
-     "alcance": 425,
-     "views": 575,
+     "alcance": 426,
+     "views": 577,
      "link": "https://www.instagram.com/reel/De1j7YJhP50/"
     },
     {
@@ -11355,8 +11216,8 @@ const DADOS_IG = {
      "comentarios": 1,
      "salvos": 0,
      "compartilhamentos": 5,
-     "alcance": 810,
-     "views": 1138,
+     "alcance": 811,
+     "views": 1139,
      "link": "https://www.instagram.com/reel/Dej78tpRrpv/"
     },
     {
@@ -11369,8 +11230,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 2,
      "compartilhamentos": 2,
-     "alcance": 734,
-     "views": 1022,
+     "alcance": 736,
+     "views": 1024,
      "link": "https://www.instagram.com/reel/DePDNlJNu0f/"
     },
     {
@@ -11383,8 +11244,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 0,
      "compartilhamentos": 1,
-     "alcance": 492,
-     "views": 869,
+     "alcance": 493,
+     "views": 870,
      "link": "https://www.instagram.com/p/Dd9TnN2llRp/"
     },
     {
@@ -12289,7 +12150,7 @@ const DADOS_IG = {
      "tipo": "VIDEO",
      "produto": "REELS",
      "data": "2025-05-29T20:34:20+0000",
-     "curtidas": 100,
+     "curtidas": 99,
      "comentarios": 37,
      "salvos": 2,
      "compartilhamentos": 20,
@@ -20140,67 +20001,184 @@ const DADOS_IG = {
    ],
    "stories": [
     {
-     "id": "17873211783658273",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T12:18:57+0000",
-     "alcance": 140,
-     "views": 167,
-     "respostas": 0,
-     "interacoes": 2
-    },
-    {
-     "id": "18108599363636440",
-     "tipo": "IMAGE",
-     "data": "2026-12-09T12:17:29+0000",
-     "alcance": 141,
-     "views": 161,
-     "respostas": 0,
-     "interacoes": 2
-    },
-    {
-     "id": "18092769689302138",
+     "id": "18205890541380863",
      "tipo": "VIDEO",
-     "data": "2026-12-09T12:15:17+0000",
-     "alcance": 145,
-     "views": 153,
+     "data": "2026-12-10T18:42:13+0000",
+     "alcance": 52,
+     "views": 55,
+     "respostas": 0,
+     "interacoes": 0
+    },
+    {
+     "id": "18481551709136669",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T18:35:50+0000",
+     "alcance": 52,
+     "views": 59,
+     "respostas": 0,
+     "interacoes": 0
+    },
+    {
+     "id": "17956731294345243",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T18:32:44+0000",
+     "alcance": 56,
+     "views": 61,
+     "respostas": 0,
+     "interacoes": 0
+    },
+    {
+     "id": "17913238455326181",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T18:30:33+0000",
+     "alcance": 58,
+     "views": 62,
+     "respostas": 0,
+     "interacoes": 0
+    },
+    {
+     "id": "17939130981142672",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T18:30:16+0000",
+     "alcance": 58,
+     "views": 62,
+     "respostas": 0,
+     "interacoes": 0
+    },
+    {
+     "id": "18111364814350142",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T18:29:03+0000",
+     "alcance": 61,
+     "views": 66,
+     "respostas": 0,
+     "interacoes": 0
+    },
+    {
+     "id": "17973800663963969",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T18:28:39+0000",
+     "alcance": 64,
+     "views": 69,
+     "respostas": 0,
+     "interacoes": 0
+    },
+    {
+     "id": "18131823196861831",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:59:28+0000",
+     "alcance": 106,
+     "views": 115,
+     "respostas": 0,
+     "interacoes": 0
+    },
+    {
+     "id": "17916575769480676",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:57:37+0000",
+     "alcance": 111,
+     "views": 120,
+     "respostas": 1,
+     "interacoes": 1
+    },
+    {
+     "id": "18508168783103959",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:49:27+0000",
+     "alcance": 113,
+     "views": 129,
+     "respostas": 0,
+     "interacoes": 0
+    },
+    {
+     "id": "18006033534010314",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:45:09+0000",
+     "alcance": 116,
+     "views": 132,
+     "respostas": 1,
+     "interacoes": 1
+    },
+    {
+     "id": "18126800377987399",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:39:12+0000",
+     "alcance": 117,
+     "views": 138,
+     "respostas": 0,
+     "interacoes": 0
+    },
+    {
+     "id": "18655705645040031",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:36:43+0000",
+     "alcance": 179,
+     "views": 201,
+     "respostas": 0,
+     "interacoes": 2
+    },
+    {
+     "id": "17883046002633715",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:28:08+0000",
+     "alcance": 128,
+     "views": 135,
+     "respostas": 0,
+     "interacoes": 0
+    },
+    {
+     "id": "17959499337320173",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:24:50+0000",
+     "alcance": 130,
+     "views": 140,
      "respostas": 0,
      "interacoes": 1
     },
     {
-     "id": "18128849521900508",
+     "id": "17938531029145257",
      "tipo": "VIDEO",
-     "data": "2026-12-09T12:14:55+0000",
-     "alcance": 150,
-     "views": 161,
-     "respostas": 0,
-     "interacoes": 3
-    },
-    {
-     "id": "18158108302526824",
-     "tipo": "VIDEO",
-     "data": "2026-12-09T12:14:21+0000",
-     "alcance": 152,
-     "views": 172,
-     "respostas": 0,
-     "interacoes": 2
-    },
-    {
-     "id": "18660628663012103",
-     "tipo": "VIDEO",
-     "data": "2026-12-09T11:44:52+0000",
-     "alcance": 155,
-     "views": 180,
+     "data": "2026-12-10T12:18:12+0000",
+     "alcance": 136,
+     "views": 155,
      "respostas": 1,
      "interacoes": 2
     },
     {
-     "id": "17933704014437644",
+     "id": "18126203998740132",
      "tipo": "VIDEO",
-     "data": "2026-12-09T11:42:00+0000",
-     "alcance": 159,
-     "views": 176,
+     "data": "2026-12-10T12:14:02+0000",
+     "alcance": 141,
+     "views": 166,
      "respostas": 0,
      "interacoes": 1
+    },
+    {
+     "id": "18038284259855239",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:09:30+0000",
+     "alcance": 205,
+     "views": 239,
+     "respostas": 0,
+     "interacoes": 2
+    },
+    {
+     "id": "17938788951147204",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T11:58:00+0000",
+     "alcance": 156,
+     "views": 173,
+     "respostas": 0,
+     "interacoes": 1
+    },
+    {
+     "id": "17962937499272444",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T11:51:14+0000",
+     "alcance": 170,
+     "views": 195,
+     "respostas": 0,
+     "interacoes": 0
     }
    ],
    "dms": {
@@ -20215,12 +20193,12 @@ const DADOS_IG = {
    "perfil": {
     "username": "missbelezastm",
     "nome": "Miss Beleza Store | Cosméticos",
-    "seguidores": 14164,
-    "seguindo": 601,
+    "seguidores": 14175,
+    "seguindo": 602,
     "totalPosts": 293,
     "bio": "🛍️ Há 23 anos no mercado da beleza, trazendo inovação e qualidade!\n💥Marcas Renomadas\nJoico, Keunê, Natum 💫\nAtendemos Cidades Vizinhas 📦\n👀Stories",
     "website": "http://wa.me/93992014888",
-    "foto": "https://scontent.fatm1-1.fna.fbcdn.net/v/t51.2885-15/412707031_1159724648323811_2319485761958677852_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=LtpVdyIoMNcQ7kNvwFg72dy&_nc_oc=AdrTH5-kPXMeSBi1NJHteuNd4wFGWFLADwPGEQ6taSQ4_tmqH-la5in1jI6CNYwklcY&_nc_zt=23&_nc_ht=scontent.fatm1-1.fna&edm=AJ-jyNUEAAAA&oh=00_AQWiszXF-JdlzDYmcHSqrKr6UwiLXQ-qNVrGvUQKo60l1Q&oe=6B1F997C"
+    "foto": "https://scontent.fatm1-1.fna.fbcdn.net/v/t51.2885-15/412707031_1159724648323811_2319485761958677852_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=LtpVdyIoMNcQ7kNvwHf9Nrx&_nc_oc=Adp87YK6Mg2QURgGhQxlBHjuH6Nr0UbaXkV4MhHXRcSRt4ACNr2bUn-bHJbE3Pu3RwTk6mq2TTbzJEwwvttJcoKe&_nc_zt=23&_nc_ht=scontent.fatm1-1.fna&edm=AJ-jyNUEAAAA&oh=00_AQVQrSaVfnudHMOn6tycva3sshpXwdj7yUieny_7v3g4ow&oe=6B20EAFC"
    },
    "posts": [
     {
@@ -20233,8 +20211,8 @@ const DADOS_IG = {
      "comentarios": 2,
      "salvos": 1,
      "compartilhamentos": 1,
-     "alcance": 1209,
-     "views": 1764,
+     "alcance": 1218,
+     "views": 1780,
      "link": "https://www.instagram.com/reel/DgQFyB2Rp4v/"
     },
     {
@@ -20247,8 +20225,8 @@ const DADOS_IG = {
      "comentarios": 10,
      "salvos": 0,
      "compartilhamentos": 7,
-     "alcance": 1370,
-     "views": 2296,
+     "alcance": 1376,
+     "views": 2303,
      "link": "https://www.instagram.com/reel/DgLK888TCKL/"
     },
     {
@@ -20261,8 +20239,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 1,
      "compartilhamentos": 4,
-     "alcance": 674,
-     "views": 1305,
+     "alcance": 679,
+     "views": 1311,
      "link": "https://www.instagram.com/p/Df0HtNjEv8F/"
     },
     {
@@ -20275,8 +20253,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 0,
      "compartilhamentos": 5,
-     "alcance": 1194,
-     "views": 1649,
+     "alcance": 1216,
+     "views": 1674,
      "link": "https://www.instagram.com/reel/DfhQsgbx4Xd/"
     },
     {
@@ -20289,8 +20267,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 0,
      "compartilhamentos": 0,
-     "alcance": 414,
-     "views": 714,
+     "alcance": 415,
+     "views": 718,
      "link": "https://www.instagram.com/p/Dez5fMtgbBf/"
     },
     {
@@ -20303,8 +20281,8 @@ const DADOS_IG = {
      "comentarios": 2,
      "salvos": 0,
      "compartilhamentos": 5,
-     "alcance": 1305,
-     "views": 1528,
+     "alcance": 1312,
+     "views": 1534,
      "link": "https://www.instagram.com/reel/DegzSrRvLO2/"
     },
     {
@@ -20317,8 +20295,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 2,
      "compartilhamentos": 1,
-     "alcance": 502,
-     "views": 1092,
+     "alcance": 503,
+     "views": 1096,
      "link": "https://www.instagram.com/p/DecngTtmikj/"
     },
     {
@@ -20331,8 +20309,8 @@ const DADOS_IG = {
      "comentarios": 3,
      "salvos": 0,
      "compartilhamentos": 1,
-     "alcance": 1912,
-     "views": 2658,
+     "alcance": 1920,
+     "views": 2664,
      "link": "https://www.instagram.com/reel/DecZtvppRW5/"
     },
     {
@@ -20345,8 +20323,8 @@ const DADOS_IG = {
      "comentarios": 53,
      "salvos": 2,
      "compartilhamentos": 10,
-     "alcance": 2776,
-     "views": 3858,
+     "alcance": 2780,
+     "views": 3862,
      "link": "https://www.instagram.com/reel/DeSafrZSYyZ/"
     },
     {
@@ -20359,8 +20337,8 @@ const DADOS_IG = {
      "comentarios": 2,
      "salvos": 0,
      "compartilhamentos": 2,
-     "alcance": 996,
-     "views": 1183,
+     "alcance": 1000,
+     "views": 1185,
      "link": "https://www.instagram.com/reel/DeSBCs-zmGs/"
     },
     {
@@ -20373,8 +20351,8 @@ const DADOS_IG = {
      "comentarios": 2,
      "salvos": 1,
      "compartilhamentos": 5,
-     "alcance": 1637,
-     "views": 2456,
+     "alcance": 1639,
+     "views": 2459,
      "link": "https://www.instagram.com/reel/DeMsrYFxYoj/"
     },
     {
@@ -20387,8 +20365,8 @@ const DADOS_IG = {
      "comentarios": 2,
      "salvos": 0,
      "compartilhamentos": 1,
-     "alcance": 1422,
-     "views": 1982,
+     "alcance": 1426,
+     "views": 1986,
      "link": "https://www.instagram.com/reel/DeILrwUzdr7/"
     },
     {
@@ -20401,8 +20379,8 @@ const DADOS_IG = {
      "comentarios": 3,
      "salvos": 1,
      "compartilhamentos": 1,
-     "alcance": 1510,
-     "views": 2540,
+     "alcance": 1512,
+     "views": 2543,
      "link": "https://www.instagram.com/reel/Dd_cWFyxM3M/"
     },
     {
@@ -20415,8 +20393,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 0,
      "compartilhamentos": 1,
-     "alcance": 537,
-     "views": 1031,
+     "alcance": 538,
+     "views": 1033,
      "link": "https://www.instagram.com/p/Dd7ObbTErP8/"
     },
     {
@@ -20430,7 +20408,7 @@ const DADOS_IG = {
      "salvos": 0,
      "compartilhamentos": 2,
      "alcance": 1430,
-     "views": 1837,
+     "views": 1839,
      "link": "https://www.instagram.com/reel/DdwEyrBxteO/"
     },
     {
@@ -20442,9 +20420,9 @@ const DADOS_IG = {
      "curtidas": 21,
      "comentarios": 6,
      "salvos": 0,
-     "compartilhamentos": 3,
-     "alcance": 1341,
-     "views": 1793,
+     "compartilhamentos": 4,
+     "alcance": 1345,
+     "views": 1801,
      "link": "https://www.instagram.com/reel/Ddoc-OBRSk7/"
     },
     {
@@ -20457,8 +20435,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 0,
      "compartilhamentos": 1,
-     "alcance": 964,
-     "views": 1226,
+     "alcance": 971,
+     "views": 1232,
      "link": "https://www.instagram.com/reel/DdWf04bAAac/"
     },
     {
@@ -20471,8 +20449,8 @@ const DADOS_IG = {
      "comentarios": 1,
      "salvos": 2,
      "compartilhamentos": 2,
-     "alcance": 889,
-     "views": 1099,
+     "alcance": 896,
+     "views": 1106,
      "link": "https://www.instagram.com/reel/DdUio7tSoKV/"
     },
     {
@@ -20486,7 +20464,7 @@ const DADOS_IG = {
      "salvos": 0,
      "compartilhamentos": 2,
      "alcance": 850,
-     "views": 1373,
+     "views": 1375,
      "link": "https://www.instagram.com/p/DdUZvARBDUe/"
     },
     {
@@ -20499,8 +20477,8 @@ const DADOS_IG = {
      "comentarios": 0,
      "salvos": 2,
      "compartilhamentos": 1,
-     "alcance": 1034,
-     "views": 1404,
+     "alcance": 1038,
+     "views": 1407,
      "link": "https://www.instagram.com/reel/DdTmJJKx_Fm/"
     },
     {
@@ -23029,7 +23007,7 @@ const DADOS_IG = {
      "tipo": "VIDEO",
      "produto": "REELS",
      "data": "2025-03-15T17:33:36+0000",
-     "curtidas": 171,
+     "curtidas": 170,
      "comentarios": 142,
      "salvos": 13,
      "compartilhamentos": 113,
@@ -24090,85 +24068,85 @@ const DADOS_IG = {
    ],
    "stories": [
     {
-     "id": "18431890162159322",
+     "id": "17870468238679372",
      "tipo": "VIDEO",
-     "data": "2026-12-09T13:14:15+0000",
-     "alcance": 361,
-     "views": 414,
-     "respostas": 1,
-     "interacoes": 4
-    },
-    {
-     "id": "18158400361543744",
-     "tipo": "VIDEO",
-     "data": "2026-12-09T12:11:30+0000",
-     "alcance": 397,
-     "views": 458,
+     "data": "2026-12-10T18:23:34+0000",
+     "alcance": 157,
+     "views": 196,
      "respostas": 0,
-     "interacoes": 5
+     "interacoes": 2
     },
     {
-     "id": "17958594720324687",
+     "id": "17942766048407338",
      "tipo": "VIDEO",
-     "data": "2026-12-09T12:11:12+0000",
-     "alcance": 419,
-     "views": 471,
+     "data": "2026-12-10T12:49:37+0000",
+     "alcance": 292,
+     "views": 347,
+     "respostas": 0,
+     "interacoes": 0
+    },
+    {
+     "id": "17923901268530196",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:25:58+0000",
+     "alcance": 312,
+     "views": 364,
+     "respostas": 0,
+     "interacoes": 1
+    },
+    {
+     "id": "18344794975274724",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:20:08+0000",
+     "alcance": 322,
+     "views": 376,
+     "respostas": 1,
+     "interacoes": 2
+    },
+    {
+     "id": "17877581754601679",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:10:03+0000",
+     "alcance": 346,
+     "views": 390,
+     "respostas": 0,
+     "interacoes": 1
+    },
+    {
+     "id": "17968613277232966",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T12:00:22+0000",
+     "alcance": 359,
+     "views": 410,
+     "respostas": 1,
+     "interacoes": 3
+    },
+    {
+     "id": "18244031560317500",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T11:46:08+0000",
+     "alcance": 369,
+     "views": 422,
+     "respostas": 0,
+     "interacoes": 2
+    },
+    {
+     "id": "18083222903726621",
+     "tipo": "VIDEO",
+     "data": "2026-12-10T11:30:38+0000",
+     "alcance": 390,
+     "views": 456,
+     "respostas": 1,
+     "interacoes": 2
+    },
+    {
+     "id": "18130610057487432",
+     "tipo": "IMAGE",
+     "data": "2026-12-10T11:22:08+0000",
+     "alcance": 415,
+     "views": 501,
      "respostas": 2,
-     "interacoes": 6
-    },
-    {
-     "id": "17998395732062156",
-     "tipo": "VIDEO",
-     "data": "2026-12-09T11:58:11+0000",
-     "alcance": 434,
-     "views": 480,
-     "respostas": 0,
      "interacoes": 3
-    },
-    {
-     "id": "17968034865229007",
-     "tipo": "VIDEO",
-     "data": "2026-12-09T11:39:47+0000",
-     "alcance": 449,
-     "views": 493,
-     "respostas": 1,
-     "interacoes": 5
-    },
-    {
-     "id": "18128662504900533",
-     "tipo": "VIDEO",
-     "data": "2026-12-09T11:36:45+0000",
-     "alcance": 448,
-     "views": 495,
-     "respostas": 0,
-     "interacoes": 3
-    },
-    {
-     "id": "17921288229537593",
-     "tipo": "VIDEO",
-     "data": "2026-12-09T11:31:30+0000",
-     "alcance": 465,
-     "views": 510,
-     "respostas": 0,
-     "interacoes": 3
-    },
-    {
-     "id": "18080429777766347",
-     "tipo": "VIDEO",
-     "data": "2026-12-09T11:25:26+0000",
-     "alcance": 473,
-     "views": 521,
-     "respostas": 0,
-     "interacoes": 3
-    },
-    {
-     "id": "17972069127200044",
-     "tipo": "VIDEO",
-     "data": "2026-12-09T11:10:42+0000",
-     "alcance": 515,
-     "views": 587,
-     "respostas": 3,
-     "interacoes": 7
     }
    ],
    "dms": {
@@ -26384,6 +26362,24 @@ const DADOS_IG = {
    "data": "2026-12-09",
    "loja": "L5",
    "seguidores": 14164,
+   "posts": 293
+  },
+  {
+   "data": "2026-12-10",
+   "loja": "L1",
+   "seguidores": 10949,
+   "posts": 808
+  },
+  {
+   "data": "2026-12-10",
+   "loja": "L4",
+   "seguidores": 8539,
+   "posts": 634
+  },
+  {
+   "data": "2026-12-10",
+   "loja": "L5",
+   "seguidores": 14175,
    "posts": 293
   }
  ],
@@ -94264,6 +94260,434 @@ const DADOS_IG = {
    "respostas": 3,
    "interacoes": 7,
    "navegacao": 539
+  },
+  {
+   "id": "18088474415334962",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T13:47:06+0000",
+   "loja": "L1",
+   "legenda": "",
+   "alcance": 183,
+   "views": 211,
+   "respostas": 2,
+   "interacoes": 3,
+   "navegacao": 55
+  },
+  {
+   "id": "18115366736259630",
+   "tipo": "IMAGE",
+   "data": "2026-12-10T13:44:41+0000",
+   "loja": "L1",
+   "legenda": "",
+   "alcance": 187,
+   "views": 218,
+   "respostas": 0,
+   "interacoes": 1,
+   "navegacao": 59
+  },
+  {
+   "id": "18127366844319117",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T13:44:15+0000",
+   "loja": "L1",
+   "legenda": "",
+   "alcance": 195,
+   "views": 224,
+   "respostas": 0,
+   "interacoes": 1,
+   "navegacao": 53
+  },
+  {
+   "id": "18098257586494835",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T13:43:40+0000",
+   "loja": "L1",
+   "legenda": "",
+   "alcance": 196,
+   "views": 225,
+   "respostas": 0,
+   "interacoes": 1,
+   "navegacao": 67
+  },
+  {
+   "id": "18075153383616892",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T13:43:23+0000",
+   "loja": "L1",
+   "legenda": "",
+   "alcance": 205,
+   "views": 228,
+   "respostas": 0,
+   "interacoes": 2,
+   "navegacao": 67
+  },
+  {
+   "id": "18095484260241596",
+   "tipo": "IMAGE",
+   "data": "2026-12-10T13:42:21+0000",
+   "loja": "L1",
+   "legenda": "",
+   "alcance": 209,
+   "views": 234,
+   "respostas": 0,
+   "interacoes": 0,
+   "navegacao": 64
+  },
+  {
+   "id": "18098622380271636",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T11:39:27+0000",
+   "loja": "L1",
+   "legenda": "",
+   "alcance": 231,
+   "views": 255,
+   "respostas": 0,
+   "interacoes": 0,
+   "navegacao": 105
+  },
+  {
+   "id": "17934518478425873",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T11:39:05+0000",
+   "loja": "L1",
+   "legenda": "Quintou!!! E hoje é dia de mostrar as reposições quientinhas da loja !!",
+   "alcance": 246,
+   "views": 274,
+   "respostas": 0,
+   "interacoes": 1,
+   "navegacao": 108
+  },
+  {
+   "id": "18131823196861831",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:59:28+0000",
+   "loja": "L4",
+   "legenda": "",
+   "alcance": 106,
+   "views": 115,
+   "respostas": 0,
+   "interacoes": 0,
+   "navegacao": 38
+  },
+  {
+   "id": "17916575769480676",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:57:37+0000",
+   "loja": "L4",
+   "legenda": "",
+   "alcance": 111,
+   "views": 120,
+   "respostas": 1,
+   "interacoes": 1,
+   "navegacao": 40
+  },
+  {
+   "id": "18508168783103959",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:49:27+0000",
+   "loja": "L4",
+   "legenda": "",
+   "alcance": 113,
+   "views": 129,
+   "respostas": 0,
+   "interacoes": 0,
+   "navegacao": 44
+  },
+  {
+   "id": "18006033534010314",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:45:09+0000",
+   "loja": "L4",
+   "legenda": "",
+   "alcance": 116,
+   "views": 132,
+   "respostas": 1,
+   "interacoes": 1,
+   "navegacao": 42
+  },
+  {
+   "id": "18126800377987399",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:39:12+0000",
+   "loja": "L4",
+   "legenda": "",
+   "alcance": 117,
+   "views": 138,
+   "respostas": 0,
+   "interacoes": 0,
+   "navegacao": 50
+  },
+  {
+   "id": "18655705645040031",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:36:43+0000",
+   "loja": "L4",
+   "legenda": "",
+   "alcance": 179,
+   "views": 201,
+   "respostas": 0,
+   "interacoes": 2,
+   "navegacao": 51
+  },
+  {
+   "id": "17883046002633715",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:28:08+0000",
+   "loja": "L4",
+   "legenda": "",
+   "alcance": 128,
+   "views": 135,
+   "respostas": 0,
+   "interacoes": 0,
+   "navegacao": 52
+  },
+  {
+   "id": "17959499337320173",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:24:50+0000",
+   "loja": "L4",
+   "legenda": "",
+   "alcance": 130,
+   "views": 140,
+   "respostas": 0,
+   "interacoes": 1,
+   "navegacao": 55
+  },
+  {
+   "id": "17938531029145257",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:18:12+0000",
+   "loja": "L4",
+   "legenda": "",
+   "alcance": 136,
+   "views": 155,
+   "respostas": 1,
+   "interacoes": 2,
+   "navegacao": 64
+  },
+  {
+   "id": "18126203998740132",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:14:02+0000",
+   "loja": "L4",
+   "legenda": "",
+   "alcance": 141,
+   "views": 166,
+   "respostas": 0,
+   "interacoes": 1,
+   "navegacao": 67
+  },
+  {
+   "id": "18038284259855239",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:09:30+0000",
+   "loja": "L4",
+   "legenda": "",
+   "alcance": 205,
+   "views": 239,
+   "respostas": 0,
+   "interacoes": 2,
+   "navegacao": 70
+  },
+  {
+   "id": "17938788951147204",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T11:58:00+0000",
+   "loja": "L4",
+   "legenda": "Chegou Reposição  multiprotetor facial  stick",
+   "alcance": 156,
+   "views": 173,
+   "respostas": 0,
+   "interacoes": 1,
+   "navegacao": 78
+  },
+  {
+   "id": "17962937499272444",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T11:51:14+0000",
+   "loja": "L4",
+   "legenda": "",
+   "alcance": 170,
+   "views": 195,
+   "respostas": 0,
+   "interacoes": 0,
+   "navegacao": 89
+  },
+  {
+   "id": "17942766048407338",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:49:37+0000",
+   "loja": "L5",
+   "legenda": "💜 Linha Juba da Widi Care: cuidado, força e definição para seus cachos! ✨ Garanta já o seu na Miss Beleza!",
+   "alcance": 292,
+   "views": 347,
+   "respostas": 0,
+   "interacoes": 0,
+   "navegacao": 128
+  },
+  {
+   "id": "17923901268530196",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:25:58+0000",
+   "loja": "L5",
+   "legenda": "✨ Seu momento de autocuidado merece esse carinho! 💚\n\nOs kits Labotrat chegaram para deixar sua rotina de cuidados ainda mais especial! 🥰 R$42,90 apenas",
+   "alcance": 312,
+   "views": 364,
+   "respostas": 0,
+   "interacoes": 1,
+   "navegacao": 170
+  },
+  {
+   "id": "18344794975274724",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:20:08+0000",
+   "loja": "L5",
+   "legenda": "",
+   "alcance": 322,
+   "views": 376,
+   "respostas": 1,
+   "interacoes": 2,
+   "navegacao": 159
+  },
+  {
+   "id": "17877581754601679",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:10:03+0000",
+   "loja": "L5",
+   "legenda": "✨ Procurando uma opção de presente especial? As bolsas são uma ótima escolha para surpreender quem você ama! Além de lindas, são práticas e cheias de estilo. ❤️🎁\nVenha conferir as opções disponíveis na Miss Beleza!",
+   "alcance": 346,
+   "views": 390,
+   "respostas": 0,
+   "interacoes": 1,
+   "navegacao": 177
+  },
+  {
+   "id": "17968613277232966",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T12:00:22+0000",
+   "loja": "L5",
+   "legenda": "🌈 Que tal surpreender neste Natal com a opção de presente dos amigos das cores? Escolha sua cor favorita, prepare seu presente e entre nessa brincadeira cheia de alegria e criatividade! ❤️💛💚",
+   "alcance": 359,
+   "views": 410,
+   "respostas": 1,
+   "interacoes": 3,
+   "navegacao": 196
+  },
+  {
+   "id": "18244031560317500",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T11:46:08+0000",
+   "loja": "L5",
+   "legenda": "Kit  probelle shampoo é Condicionador \nReparador de pontas CB cosméticos  Apenas R$49,80",
+   "alcance": 369,
+   "views": 422,
+   "respostas": 0,
+   "interacoes": 2,
+   "navegacao": 201
+  },
+  {
+   "id": "18083222903726621",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T11:30:38+0000",
+   "loja": "L5",
+   "legenda": "",
+   "alcance": 390,
+   "views": 456,
+   "respostas": 1,
+   "interacoes": 2,
+   "navegacao": 225
+  },
+  {
+   "id": "18130610057487432",
+   "tipo": "IMAGE",
+   "data": "2026-12-10T11:22:08+0000",
+   "loja": "L5",
+   "legenda": "Obrigada pela compra, linda 💕",
+   "alcance": 415,
+   "views": 501,
+   "respostas": 2,
+   "interacoes": 3,
+   "navegacao": 247
+  },
+  {
+   "id": "18205890541380863",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T18:42:13+0000",
+   "alcance": 52,
+   "views": 55,
+   "respostas": 0,
+   "interacoes": 0,
+   "loja": "L4"
+  },
+  {
+   "id": "18481551709136669",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T18:35:50+0000",
+   "alcance": 52,
+   "views": 59,
+   "respostas": 0,
+   "interacoes": 0,
+   "loja": "L4"
+  },
+  {
+   "id": "17956731294345243",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T18:32:44+0000",
+   "alcance": 56,
+   "views": 61,
+   "respostas": 0,
+   "interacoes": 0,
+   "loja": "L4"
+  },
+  {
+   "id": "17913238455326181",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T18:30:33+0000",
+   "alcance": 58,
+   "views": 62,
+   "respostas": 0,
+   "interacoes": 0,
+   "loja": "L4"
+  },
+  {
+   "id": "17939130981142672",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T18:30:16+0000",
+   "alcance": 58,
+   "views": 62,
+   "respostas": 0,
+   "interacoes": 0,
+   "loja": "L4"
+  },
+  {
+   "id": "18111364814350142",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T18:29:03+0000",
+   "alcance": 61,
+   "views": 66,
+   "respostas": 0,
+   "interacoes": 0,
+   "loja": "L4"
+  },
+  {
+   "id": "17973800663963969",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T18:28:39+0000",
+   "alcance": 64,
+   "views": 69,
+   "respostas": 0,
+   "interacoes": 0,
+   "loja": "L4"
+  },
+  {
+   "id": "17870468238679372",
+   "tipo": "VIDEO",
+   "data": "2026-12-10T18:23:34+0000",
+   "alcance": 157,
+   "views": 196,
+   "respostas": 0,
+   "interacoes": 2,
+   "loja": "L5"
   }
  ]
 };
