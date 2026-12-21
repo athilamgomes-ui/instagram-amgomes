@@ -72217,5 +72217,135 @@
   "respostas": 0,
   "interacoes": 0,
   "navegacao": 134
+ },
+ {
+  "id": "18175658755475787",
+  "tipo": "IMAGE",
+  "data": "2026-12-21T11:29:44+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L1"
+ },
+ {
+  "id": "17911886922672149",
+  "tipo": "IMAGE",
+  "data": "2026-12-21T11:29:34+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L1"
+ },
+ {
+  "id": "18120760820270883",
+  "tipo": "IMAGE",
+  "data": "2026-12-21T11:29:15+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L1"
+ },
+ {
+  "id": "17891524308652473",
+  "tipo": "IMAGE",
+  "data": "2026-12-21T11:29:00+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L1"
+ },
+ {
+  "id": "17980393074157573",
+  "tipo": "IMAGE",
+  "data": "2026-12-21T11:28:34+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L1"
+ },
+ {
+  "id": "18395394283237210",
+  "tipo": "IMAGE",
+  "data": "2026-12-21T11:28:04+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L1"
+ },
+ {
+  "id": "18105533156553403",
+  "tipo": "IMAGE",
+  "data": "2026-12-21T11:27:53+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L1"
+ },
+ {
+  "id": "18119156126335654",
+  "tipo": "IMAGE",
+  "data": "2026-12-21T11:27:39+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L1"
+ },
+ {
+  "id": "18136139926770078",
+  "tipo": "IMAGE",
+  "data": "2026-12-21T11:27:30+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L1"
+ },
+ {
+  "id": "18100939259406959",
+  "tipo": "IMAGE",
+  "data": "2026-12-21T11:27:13+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L1"
+ },
+ {
+  "id": "18460510954123124",
+  "tipo": "VIDEO",
+  "data": "2026-12-21T11:17:58+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L1"
+ },
+ {
+  "id": "17925993207533211",
+  "tipo": "VIDEO",
+  "data": "2026-12-21T11:30:00+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L5"
+ },
+ {
+  "id": "18115122947351983",
+  "tipo": "VIDEO",
+  "data": "2026-12-21T11:20:39+0000",
+  "alcance": null,
+  "views": null,
+  "respostas": null,
+  "interacoes": null,
+  "loja": "L5"
  }
 ]
