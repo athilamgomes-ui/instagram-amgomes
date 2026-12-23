@@ -73088,11 +73088,11 @@
   "data": "2026-12-22T18:35:51+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 125,
-  "views": 150,
+  "alcance": 210,
+  "views": 250,
   "respostas": 1,
   "interacoes": 1,
-  "navegacao": 154
+  "navegacao": 243
  },
  {
   "id": "18122483230796205",
@@ -73100,11 +73100,11 @@
   "data": "2026-12-22T18:35:50+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 127,
-  "views": 153,
+  "alcance": 211,
+  "views": 253,
   "respostas": 3,
   "interacoes": 3,
-  "navegacao": 155
+  "navegacao": 240
  },
  {
   "id": "17949775245086975",
@@ -73112,11 +73112,11 @@
   "data": "2026-12-22T18:35:49+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 119,
-  "views": 153,
+  "alcance": 215,
+  "views": 256,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 153
+  "navegacao": 246
  },
  {
   "id": "18063330341569157",
@@ -73124,11 +73124,11 @@
   "data": "2026-12-22T18:35:48+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 126,
-  "views": 149,
+  "alcance": 215,
+  "views": 250,
   "respostas": 0,
   "interacoes": 1,
-  "navegacao": 153
+  "navegacao": 238
  },
  {
   "id": "17920429110586896",
@@ -73136,11 +73136,11 @@
   "data": "2026-12-22T18:35:47+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 128,
-  "views": 148,
+  "alcance": 224,
+  "views": 245,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 151
+  "navegacao": 242
  },
  {
   "id": "18003459270045840",
@@ -73148,11 +73148,11 @@
   "data": "2026-12-22T18:35:46+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 130,
-  "views": 153,
+  "alcance": 222,
+  "views": 257,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 157
+  "navegacao": 246
  },
  {
   "id": "18441303916183473",
@@ -73160,11 +73160,11 @@
   "data": "2026-12-22T18:35:45+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 132,
-  "views": 157,
+  "alcance": 228,
+  "views": 264,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 160
+  "navegacao": 257
  },
  {
   "id": "18174526774479257",
@@ -73172,11 +73172,11 @@
   "data": "2026-12-22T18:35:43+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 133,
-  "views": 161,
+  "alcance": 230,
+  "views": 261,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 164
+  "navegacao": 258
  },
  {
   "id": "18118984100182025",
@@ -73184,11 +73184,11 @@
   "data": "2026-12-22T18:35:42+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 136,
-  "views": 160,
+  "alcance": 233,
+  "views": 263,
   "respostas": 1,
   "interacoes": 1,
-  "navegacao": 164
+  "navegacao": 261
  },
  {
   "id": "17918607678287610",
@@ -73196,11 +73196,11 @@
   "data": "2026-12-22T18:35:41+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 133,
-  "views": 165,
+  "alcance": 238,
+  "views": 281,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 169
+  "navegacao": 269
  },
  {
   "id": "18672047134005721",
@@ -73208,11 +73208,11 @@
   "data": "2026-12-22T18:05:41+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 143,
-  "views": 187,
+  "alcance": 246,
+  "views": 306,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 190
+  "navegacao": 293
  },
  {
   "id": "18003800138827663",
@@ -73220,11 +73220,11 @@
   "data": "2026-12-22T17:41:45+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 148,
-  "views": 197,
+  "alcance": 252,
+  "views": 308,
   "respostas": 1,
   "interacoes": 1,
-  "navegacao": 200
+  "navegacao": 297
  },
  {
   "id": "18188984356437599",
@@ -73232,11 +73232,11 @@
   "data": "2026-12-22T17:39:34+0000",
   "loja": "L1",
   "legenda": "",
-  "alcance": 155,
-  "views": 189,
+  "alcance": 258,
+  "views": 301,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 193
+  "navegacao": 299
  },
  {
   "id": "18146394169718476",
@@ -73244,11 +73244,11 @@
   "data": "2026-12-22T17:38:26+0000",
   "loja": "L1",
   "legenda": "Presente 🎁",
-  "alcance": 155,
-  "views": 195,
+  "alcance": 260,
+  "views": 311,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 198
+  "navegacao": 300
  },
  {
   "id": "18094673894284675",
@@ -73292,11 +73292,11 @@
   "data": "2026-12-22T17:53:11+0000",
   "loja": "L4",
   "legenda": "31,90 cada",
-  "alcance": 147,
-  "views": 172,
+  "alcance": 236,
+  "views": 287,
   "respostas": 0,
   "interacoes": 1,
-  "navegacao": 157
+  "navegacao": 271
  },
  {
   "id": "18148459564611256",
@@ -73304,11 +73304,11 @@
   "data": "2026-12-22T17:27:01+0000",
   "loja": "L4",
   "legenda": "Os 3 produtos  95,90",
-  "alcance": 155,
-  "views": 182,
+  "alcance": 242,
+  "views": 296,
   "respostas": 0,
   "interacoes": 1,
-  "navegacao": 169
+  "navegacao": 287
  },
  {
   "id": "17996992847862361",
@@ -73316,11 +73316,11 @@
   "data": "2026-12-22T15:05:40+0000",
   "loja": "L4",
   "legenda": "Kit Reconstrução:  Shampoo \nMáscara \nCondicionador e \nLeave-in 57,90",
-  "alcance": 175,
-  "views": 226,
+  "alcance": 263,
+  "views": 342,
   "respostas": 1,
   "interacoes": 2,
-  "navegacao": 213
+  "navegacao": 334
  },
  {
   "id": "18122842981805500",
@@ -73328,11 +73328,11 @@
   "data": "2026-12-22T15:02:01+0000",
   "loja": "L4",
   "legenda": "Kit especial: Escova secadora\nProtetor térmico e\nReparador de pontas! 573,90",
-  "alcance": 176,
-  "views": 221,
+  "alcance": 269,
+  "views": 338,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 208
+  "navegacao": 324
  },
  {
   "id": "18025369334779106",
@@ -73340,11 +73340,11 @@
   "data": "2026-12-22T17:23:15+0000",
   "loja": "L5",
   "legenda": "Com aquela fragrância marcantes.",
-  "alcance": 191,
-  "views": 215,
+  "alcance": 331,
+  "views": 368,
   "respostas": 1,
   "interacoes": 1,
-  "navegacao": 194
+  "navegacao": 361
  },
  {
   "id": "18126047059962804",
@@ -73352,11 +73352,11 @@
   "data": "2026-12-22T17:12:40+0000",
   "loja": "L5",
   "legenda": "",
-  "alcance": 199,
-  "views": 219,
+  "alcance": 340,
+  "views": 370,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 199
+  "navegacao": 362
  },
  {
   "id": "18458538325193736",
@@ -73364,11 +73364,11 @@
   "data": "2026-12-22T17:08:20+0000",
   "loja": "L5",
   "legenda": "",
-  "alcance": 214,
-  "views": 227,
+  "alcance": 350,
+  "views": 376,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 204
+  "navegacao": 369
  },
  {
   "id": "18146335483650402",
@@ -73376,11 +73376,11 @@
   "data": "2026-12-22T16:52:54+0000",
   "loja": "L5",
   "legenda": "Pink🩷🎁 Pink🩷🎁",
-  "alcance": 227,
-  "views": 240,
+  "alcance": 362,
+  "views": 382,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 215
+  "navegacao": 371
  },
  {
   "id": "17996718485864601",
@@ -73388,10 +73388,428 @@
   "data": "2026-12-22T16:40:58+0000",
   "loja": "L5",
   "legenda": "56,8$",
-  "alcance": 237,
-  "views": 276,
+  "alcance": 373,
+  "views": 417,
   "respostas": 0,
   "interacoes": 0,
-  "navegacao": 240
+  "navegacao": 396
+ },
+ {
+  "id": "18358013656269435",
+  "tipo": "IMAGE",
+  "data": "2026-12-23T12:22:07+0000",
+  "loja": "L1",
+  "legenda": "",
+  "alcance": 158,
+  "views": 168,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 82
+ },
+ {
+  "id": "18108755831376075",
+  "tipo": "IMAGE",
+  "data": "2026-12-23T12:22:06+0000",
+  "loja": "L1",
+  "legenda": "",
+  "alcance": 158,
+  "views": 178,
+  "respostas": 0,
+  "interacoes": 1,
+  "navegacao": 76
+ },
+ {
+  "id": "18176515075478451",
+  "tipo": "IMAGE",
+  "data": "2026-12-23T12:22:05+0000",
+  "loja": "L1",
+  "legenda": "",
+  "alcance": 160,
+  "views": 181,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 85
+ },
+ {
+  "id": "18363046504170066",
+  "tipo": "IMAGE",
+  "data": "2026-12-23T12:22:04+0000",
+  "loja": "L1",
+  "legenda": "",
+  "alcance": 160,
+  "views": 188,
+  "respostas": 0,
+  "interacoes": 2,
+  "navegacao": 96
+ },
+ {
+  "id": "18028715324719512",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T12:17:46+0000",
+  "loja": "L1",
+  "legenda": "",
+  "alcance": 169,
+  "views": 195,
+  "respostas": 0,
+  "interacoes": 1,
+  "navegacao": 87
+ },
+ {
+  "id": "18656943412010286",
+  "tipo": "IMAGE",
+  "data": "2026-12-23T12:17:12+0000",
+  "loja": "L1",
+  "legenda": "",
+  "alcance": 174,
+  "views": 188,
+  "respostas": 0,
+  "interacoes": 1,
+  "navegacao": 91
+ },
+ {
+  "id": "17995698099096903",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T12:14:40+0000",
+  "loja": "L1",
+  "legenda": "",
+  "alcance": 175,
+  "views": 189,
+  "respostas": 0,
+  "interacoes": 1,
+  "navegacao": 90
+ },
+ {
+  "id": "18141927493766116",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T12:12:49+0000",
+  "loja": "L1",
+  "legenda": "",
+  "alcance": 179,
+  "views": 192,
+  "respostas": 0,
+  "interacoes": 2,
+  "navegacao": 93
+ },
+ {
+  "id": "17893004355624178",
+  "tipo": "IMAGE",
+  "data": "2026-12-23T12:11:26+0000",
+  "loja": "L1",
+  "legenda": "",
+  "alcance": 180,
+  "views": 194,
+  "respostas": 0,
+  "interacoes": 1,
+  "navegacao": 83
+ },
+ {
+  "id": "18041864447886791",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T12:07:23+0000",
+  "loja": "L1",
+  "legenda": "",
+  "alcance": 185,
+  "views": 204,
+  "respostas": 0,
+  "interacoes": 1,
+  "navegacao": 97
+ },
+ {
+  "id": "18256804720309845",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T12:04:12+0000",
+  "loja": "L1",
+  "legenda": "",
+  "alcance": 190,
+  "views": 226,
+  "respostas": 0,
+  "interacoes": 1,
+  "navegacao": 103
+ },
+ {
+  "id": "18083082896771260",
+  "tipo": "IMAGE",
+  "data": "2026-12-23T13:49:28+0000",
+  "loja": "L4",
+  "legenda": "",
+  "alcance": 134,
+  "views": 147,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 59
+ },
+ {
+  "id": "17869024896694500",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T13:49:27+0000",
+  "loja": "L4",
+  "legenda": "",
+  "alcance": 135,
+  "views": 155,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 60
+ },
+ {
+  "id": "18083794268769993",
+  "tipo": "IMAGE",
+  "data": "2026-12-23T13:49:26+0000",
+  "loja": "L4",
+  "legenda": "",
+  "alcance": 137,
+  "views": 160,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 60
+ },
+ {
+  "id": "18058269404815615",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T13:49:25+0000",
+  "loja": "L4",
+  "legenda": "",
+  "alcance": 135,
+  "views": 157,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 55
+ },
+ {
+  "id": "18385535224243124",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T13:03:15+0000",
+  "loja": "L4",
+  "legenda": "",
+  "alcance": 153,
+  "views": 175,
+  "respostas": 0,
+  "interacoes": 1,
+  "navegacao": 84
+ },
+ {
+  "id": "17982899850174519",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T12:18:07+0000",
+  "loja": "L4",
+  "legenda": "",
+  "alcance": 165,
+  "views": 192,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 105
+ },
+ {
+  "id": "17912266425603157",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T11:25:04+0000",
+  "loja": "L4",
+  "legenda": "",
+  "alcance": 181,
+  "views": 219,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 119
+ },
+ {
+  "id": "18136890361918806",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T14:07:22+0000",
+  "loja": "L5",
+  "legenda": "",
+  "alcance": 186,
+  "views": 201,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 19
+ },
+ {
+  "id": "17925265770244002",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T14:06:57+0000",
+  "loja": "L5",
+  "legenda": "",
+  "alcance": 192,
+  "views": 207,
+  "respostas": 1,
+  "interacoes": 1,
+  "navegacao": 21
+ },
+ {
+  "id": "18055147046827273",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T14:06:28+0000",
+  "loja": "L5",
+  "legenda": "",
+  "alcance": 196,
+  "views": 212,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 26
+ },
+ {
+  "id": "18093024764542419",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T14:06:11+0000",
+  "loja": "L5",
+  "legenda": "",
+  "alcance": 203,
+  "views": 220,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 22
+ },
+ {
+  "id": "18121531043176265",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T13:44:44+0000",
+  "loja": "L5",
+  "legenda": "",
+  "alcance": 208,
+  "views": 228,
+  "respostas": 0,
+  "interacoes": 2,
+  "navegacao": 39
+ },
+ {
+  "id": "18157429795555761",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T13:32:22+0000",
+  "loja": "L5",
+  "legenda": "✨ O combo perfeito para presentear ou se presentear! 🖤 Necessaire Cisne, acessórios lindos e muito estilo em cada detalhe. Tudo isso você encontra aqui na Miss Beleza!",
+  "alcance": 215,
+  "views": 236,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 46
+ },
+ {
+  "id": "18109446503565992",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T12:38:14+0000",
+  "loja": "L5",
+  "legenda": "✨ Elegância em cada detalhe! Bolsas e acessórios perfeitos para deixar seu look ainda mais lindo. 💖\nVenha conferir as novidades na Miss Beleza! 🛍️�",
+  "alcance": 236,
+  "views": 260,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 73
+ },
+ {
+  "id": "18113753447192007",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T12:32:18+0000",
+  "loja": "L5",
+  "legenda": "Ideias de modelos de nécessare ✨️ 👝",
+  "alcance": 242,
+  "views": 271,
+  "respostas": 0,
+  "interacoes": 0,
+  "navegacao": 78
+ },
+ {
+  "id": "18081460748781080",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T11:43:03+0000",
+  "loja": "L5",
+  "legenda": "🎄💙 O presente perfeito para surpreender neste Natal! Um kit lindo, cheio de charme e cuidado, preparado especialmente para tornar o momento ainda mais especial. 🎁✨",
+  "alcance": 252,
+  "views": 280,
+  "respostas": 1,
+  "interacoes": 2,
+  "navegacao": 94
+ },
+ {
+  "id": "18088638545713379",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T11:31:46+0000",
+  "loja": "L5",
+  "legenda": "Kit labotrat 😍",
+  "alcance": 263,
+  "views": 296,
+  "respostas": 1,
+  "interacoes": 2,
+  "navegacao": 112
+ },
+ {
+  "id": "18158756398558184",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T11:18:04+0000",
+  "loja": "L5",
+  "legenda": "",
+  "alcance": 276,
+  "views": 316,
+  "respostas": 1,
+  "interacoes": 3,
+  "navegacao": 120
+ },
+ {
+  "id": "18434420212151292",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T21:22:25+0000",
+  "alcance": 6,
+  "views": 25,
+  "respostas": 0,
+  "interacoes": 0,
+  "loja": "L1"
+ },
+ {
+  "id": "18075943223787300",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T20:36:37+0000",
+  "alcance": 41,
+  "views": 53,
+  "respostas": 0,
+  "interacoes": 0,
+  "loja": "L1"
+ },
+ {
+  "id": "18082836725455448",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T20:31:50+0000",
+  "alcance": 43,
+  "views": 57,
+  "respostas": 0,
+  "interacoes": 0,
+  "loja": "L1"
+ },
+ {
+  "id": "18111927464209390",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T20:29:02+0000",
+  "alcance": 44,
+  "views": 55,
+  "respostas": 0,
+  "interacoes": 1,
+  "loja": "L1"
+ },
+ {
+  "id": "17946822297403701",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T20:16:49+0000",
+  "alcance": 48,
+  "views": 69,
+  "respostas": 0,
+  "interacoes": 0,
+  "loja": "L1"
+ },
+ {
+  "id": "18127130890821454",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T20:32:20+0000",
+  "alcance": 38,
+  "views": 48,
+  "respostas": 0,
+  "interacoes": 0,
+  "loja": "L4"
+ },
+ {
+  "id": "18001613933841178",
+  "tipo": "VIDEO",
+  "data": "2026-12-23T15:28:57+0000",
+  "alcance": 104,
+  "views": 122,
+  "respostas": 0,
+  "interacoes": 0,
+  "loja": "L4"
  }
 ]
